@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative coronary artery narrowing</title>
+  <desc id="desc">Simplified original diagram showing a buildup along an artery wall and a narrowed central channel, not a medical scan.</desc>
+  <defs>
+    <linearGradient id="wall" x1="25" y1="30" x2="331" y2="175" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8a18e"/>
+      <stop offset="1" stop-color="#d86a73"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="74" y1="79" x2="288" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff5ed"/>
+      <stop offset="1" stop-color="#ffe4d7"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="180" cy="104" fill="#ec9584" opacity=".18" rx="157" ry="76"/>
+  <path d="M37 101c0-38 63-68 143-68s143 30 143 68-63 68-143 68S37 139 37 101Z" fill="url(#wall)" stroke="#da7877" stroke-width="2"/>
+  <path d="M64 101c0-24 52-43 116-43s116 19 116 43-52 43-116 43-116-19-116-43Z" fill="url(#inner)" stroke="#ffd0bf" stroke-width="2"/>
+  <path d="M73 105c28 4 52 15 75 8 24-7 32-35 51-38 17-3 27 16 42 27 16 12 33 12 56 5-10 23-56 38-117 38-52 0-95-13-107-32Z" fill="#efa36f" stroke="#d98559" stroke-width="2"/>
+  <path d="M91 96h33m101-5h35" fill="none" stroke="#fffaf5" stroke-linecap="round" stroke-width="3" opacity=".85"/>
+  <path d="M83 96c20-17 42-21 62-13m51 39c15-7 32-8 49-2" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4" opacity=".8"/>
+  <path d="M100 40 77 21" fill="none" stroke="#a96c62" stroke-linecap="round" stroke-width="1.5"/>
+  <circle cx="100" cy="40" r="3" fill="#a96c62"/>
+  <text x="15" y="17" fill="#986259" font-family="Arial,sans-serif" font-size="10" font-weight="700">VESSEL WALL</text>
+  <path d="m238 77 47-49" fill="none" stroke="#a96c62" stroke-linecap="round" stroke-width="1.5"/>
+  <circle cx="238" cy="77" r="3" fill="#a96c62"/>
+  <text x="289" y="25" fill="#986259" font-family="Arial,sans-serif" font-size="9" font-weight="700">PLAQUE</text>
+  <path d="m185 71 20-40" fill="none" stroke="#a96c62" stroke-linecap="round" stroke-width="1.5"/>
+  <circle cx="185" cy="71" r="3" fill="#a96c62"/>
+  <text x="206" y="29" fill="#986259" font-family="Arial,sans-serif" font-size="8" font-weight="700">NARROWED CHANNEL</text>
+</svg>

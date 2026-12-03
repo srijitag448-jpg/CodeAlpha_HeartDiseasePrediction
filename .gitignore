@@ -1,0 +1,10 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

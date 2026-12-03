@@ -1,0 +1,5 @@
+age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak,slope,ca,thal,target,dataset_source
+49.0,0.0,2.0,110.0,,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary
+49.0,0.0,2.0,110.0,,0.0,0.0,160.0,0.0,0.0,,,,0,Hungary
+58.0,1.0,3.0,150.0,219.0,0.0,1.0,118.0,1.0,0.0,,,,1,VA Long Beach
+58.0,1.0,3.0,150.0,219.0,0.0,1.0,118.0,1.0,0.0,,,,1,VA Long Beach
