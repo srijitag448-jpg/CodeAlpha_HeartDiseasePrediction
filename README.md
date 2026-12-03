@@ -1,8 +1,8 @@
 # ❤️ CardioPredict – Heart Disease Prediction System
 
-\<p align="center">   \*\*An AI-powered healthcare analytics application for heart disease prediction\*\* \</p>
+*An AI-powered healthcare analytics application for heart disease prediction\*
 
-\<p align="center">   Python • Machine Learning • Flask • HTML • CSS • JavaScript • Plotly \</p>
+Python • Machine Learning • Flask • HTML • CSS • JavaScript • Plotly 
 
 ---
 
@@ -201,6 +201,4 @@ Always consult a qualified healthcare professional for medical evaluation.
 
 ---
 
-\<p align="center">
-&#x20; \*\*Built with ❤️ using Python and Machine Learning\*\*
-\</p>
+Built with ❤️ using Python and Machine Learning
